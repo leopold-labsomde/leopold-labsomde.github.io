@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Léopold Labsomde | Architecture et gouvernance de l’IA</title>
+<style>
+:root{--fond:#0d1117;--carte:#161b22;--trait:#30363d;--texte:#e6edf3;--gris:#9da7b3;--bleu:#79c0ff;--ambre:#d29922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.6 system-ui,sans-serif}
+.page{max-width:1180px;margin:auto;padding:32px 20px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px}
+aside{color:var(--gris);font-size:14px} aside b,aside h1{color:var(--texte)}
+.avatar{width:140px;height:140px;border-radius:50%;background:#1f6feb;color:#fff;display:grid;place-items:center;font-size:54px;font-weight:700}
+section,article{background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:18px;margin-bottom:16px}
+h2{font-size:17px;margin:0 0 12px} h3{color:var(--bleu);margin:0;font-size:17px} p{margin:8px 0} small{color:var(--gris)}
+ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px}
+li{border:1px solid #388bfd;border-radius:6px;padding:10px;text-align:center;font-size:13px} li b{display:block} li.h{border-color:var(--ambre)}
+.projets{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 16px}
+.table{overflow-x:auto} table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px} th,td{text-align:left;padding:8px;border-top:1px solid var(--trait)}
+@media(max-width:760px){.page{grid-template-columns:1fr} .projets{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="page">
+<aside>
+<!-- Photo : remplacez la ligne suivante par <img class="avatar" src="photo.jpg" alt="Léopold Labsomde"> -->
+<div class="avatar" aria-hidden="true">L</div>
+<h1>Léopold Labsomde</h1>
+<p>Québec, Canada</p>
+<p><b>Gouvernance IA</b><br>ISO/IEC 42001, Loi 25, preuves d’audit</p>
+<p><b>Architecture et sécurité</b><br>RAG, Zero Trust, STRIDE, ADR</p>
+<p><b>Outils</b><br>Microsoft 365, Entra ID, Purview, Sentinel, Python, PowerShell, Rego, KQL</p>
+<p><b>Certifications</b><br>AIGP, CIPP/C, SC-500, SC-401, CySA+, Security+<br>SC-100</p>
+<p><b>Formation</b><br>Certificat en Architecture et gestion de la cybersécurité (Université Polytechnique de Montréal)<br>Certificat en Architecture et gestion de la cybersécurité (Université Polytechnique de Montréal)  <br>Maîtrise en cybersécurité, UdeS </p>
+</aside>
+<main>
+<h1>Architecture et gouvernance de l’IA</h1>
+<p>Analyste en informatique (solutions collaboratives Microsoft 365). Mon portfolio montre comment encadrer un agent IA : identifier les risques, appliquer les contrôles, garder une preuve.</p>
+<section><h2>Architecture de référence d’un agent IA sécurisé</h2><ol><li><b>1</b>Identité et MFA</li><li><b>2</b>Passerelle et garde-fous</li><li><b>3</b>RAG avec filtrage ACL</li><li><b>4</b>Agent à droits minimaux</li><li class=h><b>5</b>Validation humaine</li><li><b>6</b>Journal d’audit</li></ol></section>
+<div class="projets"><article><h3>GraphWarden</h3><p><b>Contrôler les actions d’un agent IA</b></p><p>Passerelle vers Microsoft Graph : refus par défaut, approbation humaine et détections.</p><small>Statut : Prévu</small></article><article><h3>Modèle de menaces Agent IA + RAG</h3><p><b>Anticiper les attaques</b></p><p>Zones de confiance, analyse STRIDE et arbre d’attaque.</p><small>Statut : Prévu</small></article><article><h3>Proof Pack de gouvernance IA</h3><p><b>Relier les risques aux preuves d’audit</b></p><p>Matrice de contrôles et évaluation d’un fournisseur IA.</p><small>Statut : Prévu</small></article><article><h3>Décisions d’architecture</h3><p><b>Justifier les compromis</b></p><p>Options écartées, décisions et risques résiduels.</p><small>Statut : Prévu</small></article></div>
+<section><h2>Du risque à la preuve</h2><div class="table"><table><tr><th>Risque</th><th>Contrôle</th><th>Preuve attendue</th></tr><tr><td>Injection de prompt indirecte</td><td>Séparation instructions / données, validation humaine</td><td>Résultats de tests</td></tr><tr><td>Divulgation de données</td><td>Filtrage par ACL, DLP en sortie</td><td>Revue des droits</td></tr><tr><td>Autonomie excessive</td><td>Politiques Rego, refus par défaut</td><td>Journal des décisions</td></tr></table></div></section>
+</main>
+</div>
+</body>
+</html>
