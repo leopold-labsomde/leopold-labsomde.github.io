@@ -28,48 +28,74 @@ li{border:1px solid #388bfd;border-radius:6px;padding:10px;text-align:center;fon
 <!-- Photo -->
 <img class="avatar" src="photo1.jpg" alt="Léopold Labsomde" style="object-fit:cover">
 <h1>Léopold Labsomde</h1>
-<p>Québec, Canada</p>
-<p>
-  <!-- <p>Courriel :<br> -->
-   <a href="mailto:leopold.labsomde@gmail.com" style="color:var(--bleu)">leopold.labsomde@gmail.com</a></p> 
-   <!--  <a href="mailto:leopold.labsomde@gmail.com" style="color:var(--bleu)">Courriel</a><br> -->
+<p data-en="Quebec, Canada">Québec, Canada</p>
+<p><a href="mailto:leopold.labsomde@gmail.com" style="color:var(--bleu)">leopold.labsomde@gmail.com</a></p>
 <!-- <a href="https://www.linkedin.com/in/votre-profil" style="color:var(--bleu)">LinkedIn</a> -->
-</p>
-<p><b>Gouvernance IA</b><br>ISO/IEC 42001, Loi 25, preuves d’audit</p>
-<p><b>Architecture et sécurité</b><br>RAG, Zero Trust, STRIDE, ADR</p>
-<p><b>Outils</b><br>Microsoft 365, Entra ID, Purview, Sentinel, Python, PowerShell, Rego, KQL</p>
-<p><b>Certifications</b><br>AIGP, CIPP/C, SC-100 , SC-500, SC-401, CySA+, Security+</p>
-<p><b>Formation</b></p>
-<ul style="padding-left:18px">
-  <li style="border:0;padding:0;text-align:left;font-size:14px">Maîtrise en cybersécurité, UdeS (Université de Sherbrooke)</li>
-  <li style="border:0;padding:0;text-align:left;font-size:14px">Baccalauréat ès sciences, cybersécurité, Polytechnique Montréal</li>
-  <li style="border:0;padding:0;text-align:left;font-size:14px">Certificat en architecture et gestion de la cybersécurité, Polytechnique Montréal</li>
+<p data-en="<b>AI governance</b><br>ISO/IEC 42001, Québec Law 25, audit evidence"><b>Gouvernance IA</b><br>ISO/IEC 42001, Loi 25, preuves d’audit</p>
+<p data-en="<b>Architecture and security</b><br>RAG, Zero Trust, STRIDE, ADR"><b>Architecture et sécurité</b><br>RAG, Zero Trust, STRIDE, ADR</p>
+<p data-en="<b>Tools</b><br>Microsoft 365, Entra ID, Purview, Sentinel, Python, PowerShell, Rego, KQL"><b>Outils</b><br>Microsoft 365, Entra ID, Purview, Sentinel, Python, PowerShell, Rego, KQL</p>
+<p><b>Certifications</b><br>AIGP, CIPP/C, SC-100, SC-500, SC-401, CySA+, Security+</p>
+<p><b data-en="Education">Formation</b></p>
+<ul class="formation">
+  <li data-en="Master’s in Cybersecurity, UdeS (Université de Sherbrooke)">Maîtrise en cybersécurité, UdeS (Université de Sherbrooke)</li>
+  <li data-en="Bachelor of Science, Cybersecurity, Polytechnique Montréal">Baccalauréat ès sciences, cybersécurité, Polytechnique Montréal</li>
+  <li data-en="Certificate in Cybersecurity Architecture and Management, Polytechnique Montréal">Certificat en architecture et gestion de la cybersécurité, Polytechnique Montréal</li>
 </ul>
 </aside>
 <main>
-<h1>Architecture et gouvernance de l’IA</h1>
-<p>Analyste en informatique | Mes dépôts montrent comment encadrer un agent IA : identifier les risques, appliquer les contrôles, garder une preuve.</p>
-<section><h2>Architecture de référence d’un agent IA sécurisé</h2><ol><li><b>1</b>Identité et MFA</li><li><b>2</b>Passerelle et garde-fous</li><li><b>3</b>RAG avec filtrage ACL</li><li><b>4</b>Agent à droits minimaux</li><li class=h><b>5</b>Validation humaine</li><li><b>6</b>Journal d’audit</li></ol><p><small> Inspiré de l’OWASP (LLM et agents, 2026), de NIST SP 800-207 et du NIST AI RMF.</small></p></section></section>
+<h1 data-en="AI Architecture and Governance">Architecture et gouvernance de l’IA</h1>
+<p data-en="IT Analyst | My repositories show how to govern an AI agent: identify risks, apply controls, keep evidence.">Analyste en informatique | Mes dépôts montrent comment encadrer un agent IA : identifier les risques, appliquer les contrôles, garder une preuve.</p>
+<section><h2 data-en="Reference architecture for a secure AI agent">Architecture de référence d’un agent IA sécurisé</h2><ol>
+<li data-en="<b>1</b>Identity and MFA"><b>1</b>Identité et MFA</li>
+<li data-en="<b>2</b>Gateway and guardrails"><b>2</b>Passerelle et garde-fous</li>
+<li data-en="<b>3</b>RAG with ACL filtering"><b>3</b>RAG avec filtrage ACL</li>
+<li data-en="<b>4</b>Least-privilege agent"><b>4</b>Agent à droits minimaux</li>
+<li class="h" data-en="<b>5</b>Human approval"><b>5</b>Validation humaine</li>
+<li data-en="<b>6</b>Audit log"><b>6</b>Journal d’audit</li>
+</ol><p><small data-en="Based on OWASP (LLM and agents, 2026), NIST SP 800-207 and the NIST AI RMF.">Inspiré de l’OWASP (LLM et agents, 2026), de NIST SP 800-207 et du NIST AI RMF.</small></p></section>
 <div class="projets">
-<article><h3>agent-graph-gatekeeper</h3><p><b>Contrôler les actions d’un agent IA</b></p><p>Passerelle vers Microsoft Graph : refus par défaut, approbation humaine et détections.</p><small>Statut : Prévu</small></article>
-<article><h3>Modèle de menaces Agent IA + RAG</h3><p><b>Anticiper les attaques</b></p><p>Zones de confiance, analyse STRIDE et arbre d’attaque.</p><small>Statut : Prévu</small></article>
-<article><h3>Proof Pack de gouvernance IA</h3><p><b>Relier les risques aux preuves d’audit</b></p><p>Matrice de contrôles et évaluation d’un fournisseur IA.</p><small>Statut : Prévu</small></article>
-<article><h3>Décisions d’architecture</h3><p><b>Justifier les compromis</b></p><p>Options écartées, décisions et risques résiduels.</p><small>Statut : Prévu</small></article>
-<article><h3>Registre IA et EFVP</h3><p><b>Gouverner les systèmes et les renseignements personnels</b></p><p>Inventaire des systèmes d’IA, registre des traitements, évaluation des facteurs relatifs à la vie privée et validation humaine.</p><small>Statut : Prévu</small></article>
-<article><h3>Plateforme d’évaluation RAG et LLMOps</h3><p><b>Mesurer la qualité et la sécurité avant la mise en production</b></p><p>Tests automatisés d’exactitude, d’injection et de fuite de données, seuils de déploiement en CI/CD, suivi des coûts, de la latence et de la dérive.</p><small>Statut : Prévu</small></article>
+<article><h3>agent-graph-gatekeeper</h3><p><b data-en="Control what an AI agent can do">Contrôler les actions d’un agent IA</b></p><p data-en="Gateway to Microsoft Graph: deny by default, human approval and detections.">Passerelle vers Microsoft Graph : refus par défaut, approbation humaine et détections.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
+<article><h3 data-en="AI Agent + RAG threat model">Modèle de menaces Agent IA + RAG</h3><p><b data-en="Anticipate attacks">Anticiper les attaques</b></p><p data-en="Trust zones, STRIDE analysis and attack tree.">Zones de confiance, analyse STRIDE et arbre d’attaque.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
+<article><h3 data-en="AI governance Proof Pack">Proof Pack de gouvernance IA</h3><p><b data-en="Link risks to audit evidence">Relier les risques aux preuves d’audit</b></p><p data-en="Control matrix and AI vendor assessment.">Matrice de contrôles et évaluation d’un fournisseur IA.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
+<article><h3 data-en="Architecture decisions">Décisions d’architecture</h3><p><b data-en="Justify trade-offs">Justifier les compromis</b></p><p data-en="Rejected options, decisions and residual risks.">Options écartées, décisions et risques résiduels.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
+<article><h3 data-en="AI inventory and PIA">Registre IA et EFVP</h3><p><b data-en="Govern systems and personal information">Gouverner les systèmes et les renseignements personnels</b></p><p data-en="AI system inventory, record of processing activities, privacy impact assessment and human review.">Inventaire des systèmes d’IA, registre des traitements, évaluation des facteurs relatifs à la vie privée et validation humaine.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
+<article><h3 data-en="RAG and LLMOps evaluation platform">Plateforme d’évaluation RAG et LLMOps</h3><p><b data-en="Measure quality and security before production">Mesurer la qualité et la sécurité avant la mise en production</b></p><p data-en="Automated accuracy, injection and data leakage tests, CI/CD deployment thresholds, and cost, latency and drift monitoring.">Tests automatisés d’exactitude, d’injection et de fuite de données, seuils de déploiement en CI/CD, suivi des coûts, de la latence et de la dérive.</p><small data-en="Status: Planned">Statut : Prévu</small></article>
 </div>
- <!--  <div class="projets"><article><h3>agent-graph-gatekeeper</h3><p><b>Contrôler les actions d’un agent IA</b></p><p>Passerelle vers Microsoft Graph : refus par défaut, approbation humaine et détections.</p><small>Statut : Prévu</small></article><article><h3>Modèle de menaces Agent IA + RAG</h3><p><b>Anticiper les attaques</b></p><p>Zones de confiance, analyse STRIDE et arbre d’attaque.</p><small>Statut : Prévu</small></article><article><h3>Proof Pack de gouvernance IA</h3><p><b>Relier les risques aux preuves d’audit</b></p><p>Matrice de contrôles et évaluation d’un fournisseur IA.</p><small>Statut : Prévu</small></article><article><h3>Décisions d’architecture</h3><p><b>Justifier les compromis</b></p><p>Options écartées, décisions et risques résiduels.</p><small>Statut : Prévu</small></article></div> -->
-<section><h2>Du risque à la preuve</h2><div class="table"><table>
-<tr><th>Risque</th><th>Contrôle</th><th>Preuve attendue</th></tr>
-<tr><td>Injection de prompt indirecte</td><td>Séparation instructions / données, validation humaine</td><td>Résultats de tests</td></tr>
-<tr><td>Divulgation de données</td><td>Filtrage par ACL, DLP en sortie</td><td>Revue des droits</td></tr>
-<tr><td>Autonomie excessive</td><td>Politiques Rego, refus par défaut</td><td>Journal des décisions</td></tr>
-<tr><td>Usage non autorisé d’outils d’IA</td><td>Registre des systèmes d’IA, politique d’usage, approbation préalable</td><td>Registre et approbations</td></tr>
-<tr><td>Traitement non conforme de renseignements personnels</td><td>Évaluation des facteurs relatifs à la vie privée, minimisation des données</td><td>Rapport d’évaluation signé</td></tr>
-<tr><td>Biais et traitement inéquitable</td><td>Tests d’équité avant et après la mise en service, recours humain</td><td>Résultats et plan de correction</td></tr>
-<tr><td>Risque lié à un fournisseur d’IA</td><td>Évaluation du fournisseur, clauses contractuelles, réévaluation périodique</td><td>Grille d’évaluation et contrat</td></tr>
+<section><h2 data-en="From risk to evidence">Du risque à la preuve</h2><div class="table"><table>
+<tr><th data-en="Risk">Risque</th><th data-en="Control">Contrôle</th><th data-en="Expected evidence">Preuve attendue</th></tr>
+<tr><td data-en="Indirect prompt injection">Injection de prompt indirecte</td><td data-en="Instruction/data separation, human approval">Séparation instructions / données, validation humaine</td><td data-en="Test results">Résultats de tests</td></tr>
+<tr><td data-en="Data disclosure">Divulgation de données</td><td data-en="ACL filtering, output DLP">Filtrage par ACL, DLP en sortie</td><td data-en="Access review">Revue des droits</td></tr>
+<tr><td data-en="Excessive agency">Autonomie excessive</td><td data-en="Rego policies, deny by default">Politiques Rego, refus par défaut</td><td data-en="Decision log">Journal des décisions</td></tr>
+<tr><td data-en="Unauthorized use of AI tools">Usage non autorisé d’outils d’IA</td><td data-en="AI system inventory, acceptable use policy, prior approval">Registre des systèmes d’IA, politique d’usage, approbation préalable</td><td data-en="Inventory and approvals">Registre et approbations</td></tr>
+<tr><td data-en="Non-compliant processing of personal information">Traitement non conforme de renseignements personnels</td><td data-en="Privacy impact assessment, data minimization">Évaluation des facteurs relatifs à la vie privée, minimisation des données</td><td data-en="Signed assessment report">Rapport d’évaluation signé</td></tr>
+<tr><td data-en="Bias and unfair treatment">Biais et traitement inéquitable</td><td data-en="Fairness testing before and after deployment, human recourse">Tests d’équité avant et après la mise en service, recours humain</td><td data-en="Results and remediation plan">Résultats et plan de correction</td></tr>
+<tr><td data-en="AI vendor risk">Risque lié à un fournisseur d’IA</td><td data-en="Vendor assessment, contract clauses, periodic reassessment">Évaluation du fournisseur, clauses contractuelles, réévaluation périodique</td><td data-en="Assessment scorecard and contract">Grille d’évaluation et contrat</td></tr>
 </table></div></section>
 </main>
 </div>
+<script>
+(function(){
+  var textes=document.querySelectorAll('[data-en]'),bouton=document.getElementById('langue'),meta=document.querySelector('meta[name=description]');
+  var fr=Array.prototype.map.call(textes,function(x){return x.innerHTML}),titre=document.title,desc=meta.content,courante='fr';
+  function afficher(l){
+    var en=l==='en';
+    courante=l;
+    textes.forEach(function(x,i){x.innerHTML=en?x.dataset.en:fr[i]});
+    document.documentElement.lang=l;
+    document.title=en?'Léopold Labsomde | AI Architecture and Governance':titre;
+    meta.content=en?'Léopold Labsomde’s portfolio: personal projects in AI architecture and governance.':desc;
+    bouton.textContent=en?'FR':'EN';
+    bouton.lang=en?'fr':'en';
+    bouton.setAttribute('aria-label',en?'Passer au français':'Switch to English');
+  }
+  bouton.addEventListener('click',function(){
+    afficher(courante==='fr'?'en':'fr');
+    try{localStorage.setItem('langue',courante)}catch(e){}
+  });
+  var l=new URLSearchParams(location.search).get('lang');
+  if(l!=='fr'&&l!=='en'){try{l=localStorage.getItem('langue')}catch(e){}}
+  if(l==='en')afficher('en');
+})();
+</script>
 </body>
 </html>
